@@ -1,0 +1,18 @@
+# Allowable Codes
+
+All spatial data is represented in the farm-budgets-data files with a particular code.  There are only a few codes available for use, and these are shown below: 
+
+* *[ANSI / State Codes](http://www.census.gov/geo/reference/ansi_statetables.html)*  Either the two letter code (ALL CAPS), or two number numeric code are allowed.  The two letter code is preferred.
+
+* *[ANSI / FIPS Counyy Codes](http://www.census.gov/geo/reference/codes/cou.html)* Only the 6 number numeric code is allowed.  
+
+## Processing 
+
+The following pseudo-code is used for code determination.
+
+ reexp Match | Code type
+ --- | ---
+ ```/^[A-Z]{2}$/``` | State Code
+ ```/^\d{2}$/``` | State Code
+ ```/^\d{6}$/``` | County Code
+ 
