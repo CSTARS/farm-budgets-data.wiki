@@ -1,6 +1,6 @@
 # Allowable Codes
 
-All spatial data is represented in the farm-budgets-data files with a particular code.  There are only a few codes available for use, and these are shown below: 
+All spatial data is represented in the farm-budgets-data files with one column and a particular code.  The column is called *boundary* and the code is a limited set of codes available for use, and these are shown below: 
 
 * *[ANSI / State Codes](http://www.census.gov/geo/reference/ansi_statetables.html)*  Either the two letter code (ALL CAPS), or two number numeric code are allowed.  The two letter code is preferred.
 
