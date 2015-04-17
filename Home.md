@@ -70,6 +70,10 @@ The following price tables exist:
 
 ## Production Materials
 
+| *budget_id* | commodity | location | phase | material | amount |
+| --- | --- | --- | --- | --- | --- |
+
+
 This table is the amount of all the items that is need to grow a particular commodity
 ## Using the farm budget data for SWAP Modeling
 
@@ -78,5 +82,4 @@ One of the main purposes for the (farm-budgets-data) is to provide support for t
 In order to calculate this for the AHB-PNW Crop management Zones, we run the budget application for each county in each CMZ, we then weight the budgets by the number of acres that exist for each commodity and for each pixel within the AHB grid.  
 
 So, we create a table as so: 
-
 
