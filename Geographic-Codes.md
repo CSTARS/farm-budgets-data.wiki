@@ -15,4 +15,5 @@ The following pseudo-code is used for code determination.
  ```/^[A-Z]{2}$/``` | State Code
  ```/^\d{2}$/``` | State Code
  ```/^\d{6}$/``` | County Code
+```/^\d{2}ag\d{3}$/``` | Ag District
  
