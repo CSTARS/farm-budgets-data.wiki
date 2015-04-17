@@ -6,7 +6,7 @@ All spatial data is represented in the farm-budgets-data files with one column a
 
 * *[ANSI / FIPS County Codes](http://www.census.gov/geo/reference/codes/cou.html)* Only the 6 number numeric code is allowed.  
 
-* *[USDA Agricultural Districts] Only a 7 alpha-numeric designation is allowed.  This is a locally defined code.
+* *USDA Agricultural Districts* Only a 7 alpha-numeric designation is allowed.  This is a locally defined code.
 
 ## Processing 
 
