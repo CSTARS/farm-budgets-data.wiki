@@ -4,7 +4,9 @@ All spatial data is represented in the farm-budgets-data files with one column a
 
 * *[ANSI / State Codes](http://www.census.gov/geo/reference/ansi_statetables.html)*  Either the two letter code (ALL CAPS), or two number numeric code are allowed.  The two letter code is preferred.
 
-* *[ANSI / FIPS Counyy Codes](http://www.census.gov/geo/reference/codes/cou.html)* Only the 6 number numeric code is allowed.  
+* *[ANSI / FIPS County Codes](http://www.census.gov/geo/reference/codes/cou.html)* Only the 6 number numeric code is allowed.  
+
+* *[USDA Agricultural Districts] Only a 7 alpha-numeric designation is allowed.  This is a locally defined code.
 
 ## Processing 
 
