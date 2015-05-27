@@ -1,0 +1,5 @@
+The NASS data comes almost exclusively from another github project, https://github.com/CSTARS/nass-summary.  The idea was that the NASS summary are useful for other projects as well, though this is questionable :)  Even so, the NASS section is pretty complicated.
+
+## commodity_price
+
+The commodity_price table includes all the recent survey data on commodity prices.  The original NASS quickstats data is used, and any price related dataitems are parsed to determine the units, and which subcommodities are referenced.  As in the production tables, when missing, higher level subcommodities are added together.  This can be confusing with prices however, as for example the yields between processsing and market tomatoes are so different they really shouldn't be added together.  No items with different units are combined, so in that case you have price values for each unit type of the commodities. 
