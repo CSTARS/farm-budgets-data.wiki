@@ -2,10 +2,9 @@ The *UCD-AHB* directory constitutes UC Davis' best effort to formulate crop budg
 
 ## poplar_yield
 
-The poplar_yield data comes from the UCD-AHB project. This project
-includes data that predicts poplar yield on a 4km grid.  In order to
-calculate the polar yield from this, we compute the pixel fraction for
-each county, and then use this to calculate the yield for each county.
+The poplar_yield data comes from the UCD-AHB project includes data that predicts 
+poplar yield on a 4km grid.  In order to calculate the polar yield from this, we compute
+the pixel fraction for each county, and then use this to calculate the yield for each county.
 
 ```{sql}
 create temp table poplar_cnty_yield as
